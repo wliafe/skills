@@ -27,7 +27,7 @@ npx skills add wliafe/skills --all -g
 | --- | --- | --- |
 | [gdrive](skills/gdrive) | 用户提到网盘、云盘、Google Drive、gdrive，或要在网盘里找、传、下、整理文件 | macOS 上已登录的 Google Drive 桌面端，本地同步目录可访问 |
 | [drawio-skill](skills/drawio-skill) | 要用 Next AI Draw.io 画图、改图、插图片、导出 | Next AI Draw.io MCP（`@next-ai-drawio/mcp-server`） |
-| [notion-maintenance-skill](skills/notion-maintenance-skill) | 沿目录树按需读取 Notion 内容、排查 MCP 连接，或在写前定位 Notion 实时维护指南 | Notion MCP |
+| [notes](skills/notes) | 沿本地 `~/notes` 目录树按需读取 Markdown 笔记，或在明确授权时按 `~/notes/约定.md` 维护工作台 | 本地 `~/notes` Markdown 笔记目录（Git 仓库） |
 | [team-handoff](skills/team-handoff) | 用户要求用团队，或需要把任务交给队友并行或接力执行 | 支持子智能体和共享任务板的 DeepSeek Harness |
 | [read-project](skills/read-project) | 了解陌生项目，或为改代码、配置环境、创建 worktree 补齐项目背景 | 可读取目标项目文件 |
 | [personal-coding-style](skills/personal-coding-style) | 编写、重构或审查代码时，按个人习惯判断职责划分、函数拆分、跨项目复用和状态归属 | 无 |
@@ -46,11 +46,11 @@ npx skills add wliafe/skills --all -g
 
 技能只管工具怎么用、怎么交付，不规定构图、配色和字体。连接、图片限制和绘图约定在 `references/` 里。
 
-### notion-maintenance-skill
+### notes
 
-用 Notion MCP 沿目录树逐层定位并按需读取 Notion 内容，同时提供只读 MCP 连接检查与排查。规则正文、收集范围与结构演进规范只在 Notion 实时维护指南里，不内置在本技能中。
+沿本地 `~/notes` 目录树逐层定位并按需读取 Markdown 笔记（从 `~/notes/README.md` 路由到具体分类与子文档）。规则正文、收集口径、归档周期与目录演进规范只在 `~/notes/约定.md` 中，不内置在本技能里。
 
-仅点名本技能、没有其他说明时，只做只读连接检查或确认读取入口，不默认收集对话或写入。只有明确要求写入或整理时，才先沿目录树找 Notion 实时维护指南并按其执行。
+仅点名本技能、没有其他说明时，只做目录或状态只读检查，不默认收集对话或写入。只有明确要求写入、整理或迁树时，才先读取 `~/notes/约定.md` 按规程执行，并完成相对链接校验、确认后移入 `~/.Trash` 删除与 Git 提交推送。
 
 ### read-project
 
@@ -66,9 +66,9 @@ skills/
 ├── gdrive/
 │   ├── SKILL.md
 │   └── evals/            只读测试题
-├── notion-maintenance-skill/
+├── notes/
 │   ├── SKILL.md
-│   └── references/        MCP 检查与连接、目录树读取方法
+│   └── references/        ~/notes 目录树按需读取与核对方法
 ├── personal-coding-style/
 │   └── SKILL.md           个人编码习惯与设计取舍
 ├── read-project/
