@@ -30,7 +30,7 @@ npx skills add wliafe/skills --all -g
 | [notes](skills/notes) | 沿本地 `~/notes` 目录树按需读取 Markdown 笔记，或在明确授权时按 `~/notes/约定.md` 维护工作台 | 本地 `~/notes` Markdown 笔记目录（Git 仓库） |
 | [team-handoff](skills/team-handoff) | 用户要求用团队，或需要把任务交给队友并行或接力执行 | 支持子智能体和共享任务板的 DeepSeek Harness |
 | [read-project](skills/read-project) | 了解陌生项目，或为改代码、配置环境、创建 worktree 补齐项目背景 | 可读取目标项目文件 |
-| [personal-coding-style](skills/personal-coding-style) | 编写、重构或审查代码时，按个人习惯判断职责划分、函数拆分、跨项目复用和状态归属 | 无 |
+| [personal-coding-style](skills/personal-coding-style) | 编写、重构或审查代码时，按个人习惯判断职责划分、函数拆分、跨项目复用、状态归属与关键功能测试维护 | 无 |
 
 ### gdrive
 
@@ -70,7 +70,7 @@ skills/
 │   ├── SKILL.md
 │   └── references/        ~/notes 目录树按需读取与核对方法
 ├── personal-coding-style/
-│   └── SKILL.md           个人编码习惯与设计取舍
+│   └── SKILL.md           个人编码习惯、设计取舍与测试规范
 ├── read-project/
 │   └── SKILL.md           从项目文档、启动入口和目录职责走到核心代码
 └── team-handoff/
