@@ -28,7 +28,6 @@ npx skills add wliafe/skills --all -g
 | [gdrive](skills/gdrive) | 用户提到网盘、云盘、Google Drive、gdrive，或要在网盘里找、传、下、整理文件 | macOS 上已登录的 Google Drive 桌面端，本地同步目录可访问 |
 | [drawio-skill](skills/drawio-skill) | 要用 Next AI Draw.io 画图、改图、插图片、导出 | Next AI Draw.io MCP（`@next-ai-drawio/mcp-server`） |
 | [notes](skills/notes) | 沿本地 `~/notes` 目录树按需读取 Markdown 笔记，或在明确授权时按 `~/notes/约定.md` 维护工作台 | 本地 `~/notes` Markdown 笔记目录（Git 仓库） |
-| [team-handoff](skills/team-handoff) | 用户要求用团队，或需要把任务交给队友并行或接力执行 | 支持子智能体和共享任务板的 DeepSeek Harness |
 | [read-project](skills/read-project) | 了解陌生项目，或为改代码、配置环境、创建 worktree 补齐项目背景 | 可读取目标项目文件 |
 | [personal-coding-style](skills/personal-coding-style) | 编写、重构或审查代码时，按个人习惯判断职责划分、函数拆分、跨项目复用、状态归属与关键功能测试维护 | 无 |
 
@@ -71,8 +70,6 @@ skills/
 │   └── references/        ~/notes 目录树按需读取与核对方法
 ├── personal-coding-style/
 │   └── SKILL.md           个人编码习惯、设计取舍与测试规范
-├── read-project/
-│   └── SKILL.md           从项目文档、启动入口和目录职责走到核心代码
-└── team-handoff/
-    └── SKILL.md           调查与执行模板、会话内复用和任务交接
+└── read-project/
+    └── SKILL.md           从项目文档、启动入口和目录职责走到核心代码
 ```
